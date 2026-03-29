@@ -102,7 +102,3 @@ postmortem_template.md
 - **P1:** Data loss risk or customer-facing outage
 - **P2:** Degraded functionality or delayed data
 - **P3:** Operational nuisance, no SLA impact
-
----
-
-*Maintained by [Alex Barreto](https://github.com/axbo) — Data & AI Practice Lead, Entrada AI*
